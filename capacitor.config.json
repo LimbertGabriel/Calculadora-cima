@@ -1,0 +1,8 @@
+{
+  "appId": "com.hidroponiacima.app",
+  "appName": "Hidroponía CIMA",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f3f6e9"
+  }
+}
